@@ -5,7 +5,7 @@ A consolidated submission of my PayTabs internship assessments covering Java bac
 
 **Submitted by:** Anusree P B  
 **Qualification:** M.Sc. Applied Data Science  
-**CGPA:** 9.3
+
 
 ---
 
